@@ -9,7 +9,6 @@ Copyright (C) 2026 Visaroy (https://visaroy.com)
 | Software | `core/`, `tools/`, `test/`, `app/`, `protocol/orbike.dbc`, scripts in `hardware/`, build and CI files | [GPL-3.0-only](LICENSES/GPL-3.0-only.txt) |
 | Hardware | `hardware/kicad/`, `hardware/export/`, `data/` | [CERN-OHL-S-2.0](LICENSES/CERN-OHL-S-2.0.txt) |
 | Documents | `docs/`, all `.md` files | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
-| Orbike name and logo | `assets/`, the logo in `app/index.html` | [Not licensed](LICENSES/LicenseRef-Orbike-Brand.txt) |
 
 ## Software
 
