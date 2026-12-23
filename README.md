@@ -78,7 +78,7 @@ The design is still cheap to change, so critical eyes are the most useful help. 
 - **Mobile:** tell us which Bluetooth library you would trust today.
 - **Anyone:** pick one of our [open questions](docs/open-questions.md). "We tried this and it failed" is a great answer.
 
-**No technical skills?** [Put yourself on an Orbike](https://orbike.me/make-a-film/): make a short AI film with your own photo, our pictures and your own scene, then [send us the link](https://github.com/orbike-me/orbike-web/issues/new?template=community-film.yml).
+**No technical skills?** [Put yourself on an Orbike](https://orbike.me/make-a-film/): make a short AI film with your own photo, our pictures and your own scene, then [send us the link](https://github.com/orbike-me/orbike-web/issues/new?template=community-film.yml). See our films on [Higgsfield](https://higgsfield.ai/@prcznsk/projects/orbike).
 
 Small tasks have the label [good first issue](https://github.com/orbike-me/orbike-electronics/labels/good%20first%20issue). See the [roadmap](docs/roadmap.md) and the [contributing guide](https://github.com/orbike-me/.github/blob/main/CONTRIBUTING.md). We follow a [code of conduct](https://github.com/orbike-me/.github/blob/main/CODE_OF_CONDUCT.md). Talk to us on [Discord](https://discord.gg/kVjJN4uqZz), channel `#electronics-controllers`.
 
