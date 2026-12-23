@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Visaroy
+// SPDX-License-Identifier: GPL-3.0-only
 #include <algorithm>
 #include <cstdio>
 #include <random>

@@ -1,4 +1,4 @@
-ERC report (2026-12-23T09:16:11, Encoding UTF8)
+ERC report (2026-12-23T10:35:41, Encoding UTF8)
 Report includes: Errors, Warnings, Exclusions
 
 ***** Sheet /
@@ -16,7 +16,7 @@ Report includes: Errors, Warnings, Exclusions
 ***** Sheet /Guard/
 [same_local_global_label]: Local and global labels have same name
     ; warning
-    @(111.76 mm, 214.63 mm): Symbol #PWR5024 Pin 1 [Power input, Line]
+    @(82.55 mm, 119.38 mm): Symbol #PWR5009 Pin 1 [Power input, Line]
     @(524.51 mm, 134.62 mm): Label 'GND'
 
 ***** Sheet /Rear sphere controller/

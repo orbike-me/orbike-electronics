@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Visaroy
+// SPDX-License-Identifier: GPL-3.0-only
 // Orbike: LED image on a fixed sphere that imitates a rolling, steered and leaning wheel.
 // No hardware dependencies: the same file builds on a PC (tests) and on the ESP32-S3.
 //

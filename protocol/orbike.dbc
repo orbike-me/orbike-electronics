@@ -65,6 +65,7 @@ BO_ 1538 FromGuard: 8 Guard
 BO_ 1553 Image: 8 MainUnit
  SG_ IsoTpImage : 0|64@1+ (1,0) [0|0] "" FrontSphere,RearSphere
 
+CM_ "Orbike CAN bus. Copyright (C) 2026 Visaroy. License: GPL-3.0-only. https://github.com/orbike-me/orbike-electronics";
 CM_ BO_ 16 "Computed by the main unit from the encoders and wheel sensors, 200 times a second.";
 CM_ BO_ 32 "The guard only reports its decision. No message on this bus can grant ride permission.";
 CM_ SG_ 16 Lean "Positive leans to the right.";

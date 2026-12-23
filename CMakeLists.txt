@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Visaroy
+# SPDX-License-Identifier: GPL-3.0-only
 cmake_minimum_required(VERSION 3.16)
 project(orbike_electronics VERSION 0.5.0 LANGUAGES CXX)
 set(CMAKE_CXX_STANDARD 17)

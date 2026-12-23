@@ -1,4 +1,6 @@
 #!/bin/sh
+# SPDX-FileCopyrightText: 2026 Visaroy
+# SPDX-License-Identifier: GPL-3.0-only
 # Rebuilds the schematics and everything in export/, then checks them. Needs KiCad 10 and Python 3.
 # Usage: sh hardware/build.sh [KiCad symbols folder]
 set -e

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <export version="E">
   <design>
-    <source>/work/repo1/hardware/kicad/orbike-electronics.kicad_sch</source>
-    <date>2026-12-23T09:16:12</date>
+    <source>/work/hardware/kicad/orbike-electronics.kicad_sch</source>
+    <date>2026-12-23T10:35:42</date>
     <tool>Eeschema 10.0.9</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -12,8 +12,8 @@
         <date>2026-12-22</date>
         <source>orbike-electronics.kicad_sch</source>
         <comment number="1" value="Proposal for the bench prototype. Not built or measured yet."/>
-        <comment number="2" value=""/>
-        <comment number="3" value=""/>
+        <comment number="2" value="Copyright (C) 2026 Visaroy, CERN-OHL-S-2.0"/>
+        <comment number="3" value="https://github.com/orbike-me/orbike-electronics"/>
         <comment number="4" value=""/>
         <comment number="5" value=""/>
         <comment number="6" value=""/>
@@ -30,8 +30,8 @@
         <date>2026-12-22</date>
         <source>power.kicad_sch</source>
         <comment number="1" value="Proposal for the bench prototype. Not built or measured yet."/>
-        <comment number="2" value=""/>
-        <comment number="3" value=""/>
+        <comment number="2" value="Copyright (C) 2026 Visaroy, CERN-OHL-S-2.0"/>
+        <comment number="3" value="https://github.com/orbike-me/orbike-electronics"/>
         <comment number="4" value=""/>
         <comment number="5" value=""/>
         <comment number="6" value=""/>
@@ -48,8 +48,8 @@
         <date>2026-12-22</date>
         <source>sphere-controller.kicad_sch</source>
         <comment number="1" value="Proposal for the bench prototype. Not built or measured yet."/>
-        <comment number="2" value=""/>
-        <comment number="3" value=""/>
+        <comment number="2" value="Copyright (C) 2026 Visaroy, CERN-OHL-S-2.0"/>
+        <comment number="3" value="https://github.com/orbike-me/orbike-electronics"/>
         <comment number="4" value=""/>
         <comment number="5" value=""/>
         <comment number="6" value=""/>
@@ -66,8 +66,8 @@
         <date>2026-12-22</date>
         <source>main-unit.kicad_sch</source>
         <comment number="1" value="Proposal for the bench prototype. Not built or measured yet."/>
-        <comment number="2" value=""/>
-        <comment number="3" value=""/>
+        <comment number="2" value="Copyright (C) 2026 Visaroy, CERN-OHL-S-2.0"/>
+        <comment number="3" value="https://github.com/orbike-me/orbike-electronics"/>
         <comment number="4" value=""/>
         <comment number="5" value=""/>
         <comment number="6" value=""/>
@@ -84,8 +84,8 @@
         <date>2026-12-22</date>
         <source>guard.kicad_sch</source>
         <comment number="1" value="Proposal for the bench prototype. Not built or measured yet."/>
-        <comment number="2" value=""/>
-        <comment number="3" value=""/>
+        <comment number="2" value="Copyright (C) 2026 Visaroy, CERN-OHL-S-2.0"/>
+        <comment number="3" value="https://github.com/orbike-me/orbike-electronics"/>
         <comment number="4" value=""/>
         <comment number="5" value=""/>
         <comment number="6" value=""/>
@@ -102,8 +102,8 @@
         <date>2026-12-22</date>
         <source>sphere-controller.kicad_sch</source>
         <comment number="1" value="Proposal for the bench prototype. Not built or measured yet."/>
-        <comment number="2" value=""/>
-        <comment number="3" value=""/>
+        <comment number="2" value="Copyright (C) 2026 Visaroy, CERN-OHL-S-2.0"/>
+        <comment number="3" value="https://github.com/orbike-me/orbike-electronics"/>
         <comment number="4" value=""/>
         <comment number="5" value=""/>
         <comment number="6" value=""/>

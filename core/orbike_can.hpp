@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Visaroy
+// SPDX-License-Identifier: GPL-3.0-only
 // Orbike: messages on the CAN bus, 500 kbit/s, 11-bit identifiers, little-endian.
 // The same layout is described for other tools in protocol/orbike.dbc; the test compares both.
 // A lower identifier wins the bus, so ride data always goes ahead of settings and images.

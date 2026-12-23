@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Visaroy
+# SPDX-License-Identifier: GPL-3.0-only
 """Compares the C++ frames with protocol/orbike.dbc and estimates the bus load.
 
 Usage, from the project root (needs: pip install cantools):

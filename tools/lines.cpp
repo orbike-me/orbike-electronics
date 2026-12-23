@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Visaroy
+// SPDX-License-Identifier: GPL-3.0-only
 // Splits a sphere's LEDs into 16 strings: one route through all LEDs, with no hop longer than
 // the wire between LEDs, cut into equal parts.
 // Usage: lines input.csv output.csv [longest_hop_mm]

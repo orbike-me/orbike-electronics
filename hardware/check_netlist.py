@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Visaroy
+# SPDX-License-Identifier: GPL-3.0-only
 """Checks the exported netlist against what the firmware and the safety rules expect.
 
 Usage: kicad-cli sch export netlist --format kicadxml -o netlist.xml kicad/orbike-electronics.kicad_sch

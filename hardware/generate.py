@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Visaroy
+# SPDX-License-Identifier: GPL-3.0-only
 """Generates the Orbike KiCad 10 schematics (kicad/orbike-electronics.kicad_*).
 
 Usage: python3 generate.py <KiCad symbols folder>
@@ -287,7 +289,9 @@ class Sheet:
         root = ["kicad_sch", ["version", "20260306"], ["generator", q("orbike_generate")], ["generator_version", q("10.0")],
                 ["uuid", q(self.uuid)], ["paper", q(self.paper)] if isinstance(self.paper, str) else ["paper", q("User"), "594", str(self.paper)],
                 ["title_block", ["title", q(self.title)], ["date", q("2026-12-22")], ["rev", q("0.5")], ["company", q("Orbike")],
-                 ["comment", "1", q("Proposal for the bench prototype. Not built or measured yet.")]],
+                 ["comment", "1", q("Proposal for the bench prototype. Not built or measured yet.")],
+                 ["comment", "2", q("Copyright (C) 2026 Visaroy, CERN-OHL-S-2.0")],
+                 ["comment", "3", q("https://github.com/orbike-me/orbike-electronics")]],
                 ["lib_symbols"] + list(self.used.values())] + self.items + list(sheets) + [["embedded_fonts", "no"]]
         (OUT / self.file).write_text(dump(root) + "\n", encoding="utf-8")
 

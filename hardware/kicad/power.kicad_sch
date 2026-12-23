@@ -9,7 +9,9 @@
 		(date "2026-12-22")
 		(rev "0.5")
 		(company "Orbike")
-		(comment 1 "Proposal for the bench prototype. Not built or measured yet."))
+		(comment 1 "Proposal for the bench prototype. Not built or measured yet.")
+		(comment 2 "Copyright (C) 2026 Visaroy, CERN-OHL-S-2.0")
+		(comment 3 "https://github.com/orbike-me/orbike-electronics"))
 	(lib_symbols
 		(symbol "Device:Battery"
 			(pin_numbers (hide yes))

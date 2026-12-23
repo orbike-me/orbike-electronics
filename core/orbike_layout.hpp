@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Visaroy
+// SPDX-License-Identifier: GPL-3.0-only
 // Orbike: LED positions from the model (CSV: id,x,y,z in metres from the sphere centre) and a
 // geodesic grid. The v5 and v6 housings are flattened at the sides, so the image uses the direction p/|p|
 // and the rolling speed uses the constant sphere radius R.

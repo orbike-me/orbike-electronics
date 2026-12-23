@@ -86,4 +86,6 @@ Orbike is a project by [Visaroy](https://visaroy.com). Much of the code, schemat
 
 ## Licences
 
+Copyright (C) 2026 [Visaroy](https://visaroy.com). See [NOTICE.md](NOTICE.md) for the owner and the terms of each part.
+
 Code is under GPL-3.0, hardware under CERN-OHL-S-2.0, documents under CC BY-SA 4.0. In short: use it, change it, sell it, and share your changes under the same terms. Details are in [LICENSING.md](LICENSING.md). The Orbike name and logo are not covered by these licences.

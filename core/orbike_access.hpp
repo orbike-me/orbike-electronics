@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Visaroy
+// SPDX-License-Identifier: GPL-3.0-only
 // Orbike: ride permission. The only output is one permission bit, held in a latching relay.
 // Permission drives the assist "enable" input and releases the parking lever latch.
 // This module knows nothing about brakes, steering or motor power and cannot affect them.
