@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it."
+title: "Orbike electronics"
+abstract: "LED sphere controllers, phone access, CAN bus and schematics for Orbike, a tilting four-wheel e-bike. Design stage, not built."
+type: software
+authors:
+  - alias: Visaroy
+    website: "https://visaroy.com"
+  - name: "Orbike contributors"
+version: 0.5.0
+date-released: 2026-12-23
+license:
+  - GPL-3.0-only
+  - CERN-OHL-S-2.0
+  - CC-BY-SA-4.0
+repository-code: "https://github.com/orbike-me/orbike-electronics"
+url: "https://orbike.me"

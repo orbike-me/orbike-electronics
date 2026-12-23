@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Orbike")(type "KiCad")(uri "${KIPRJMOD}/Orbike.kicad_sym")(options "")(descr "Orbike modules"))
+)

@@ -1,0 +1,9 @@
+name: Idea or question
+description: Suggest something, or answer one of our open questions
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea, question or answer
+    validations:
+      required: true

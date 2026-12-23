@@ -1,0 +1,7 @@
+The Orbike name and logo are not covered by the licences of this repository.
+
+They are included so that the project can identify itself. You may leave them in
+place when you share unmodified copies. If you publish your own version, replace
+the name and logo so that nobody mistakes it for the original project.
+
+Details: https://github.com/orbike-me/.github/blob/main/TRADEMARKS.md

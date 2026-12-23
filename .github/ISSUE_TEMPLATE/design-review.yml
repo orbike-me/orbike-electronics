@@ -1,0 +1,27 @@
+name: Design review
+description: You found something wrong, risky or unclear in the schematics, protocol or architecture
+labels: [design review]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: Page of the schematics, message, document or part, for example "Guard, K401"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is the problem?
+      description: What could happen, and when
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What would you change?
+  - type: dropdown
+    id: basis
+    attributes:
+      label: How do you know?
+      options: [I have built something similar, Datasheet or calculation, Experience or a hunch]

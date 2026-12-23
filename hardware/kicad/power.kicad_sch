@@ -1,0 +1,1572 @@
+(kicad_sch
+	(version 20260306)
+	(generator "orbike_generate")
+	(generator_version "10.0")
+	(uuid "006b87d4-212a-576a-938b-5ae33886660a")
+	(paper "A3")
+	(title_block
+		(title "Orbike power distribution")
+		(date "2026-12-22")
+		(rev "0.5")
+		(company "Orbike")
+		(comment 1 "Proposal for the bench prototype. Not built or measured yet."))
+	(lib_symbols
+		(symbol "Device:Battery"
+			(pin_numbers (hide yes))
+			(pin_names (offset 0) (hide yes))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "BT"
+				(at 2.54 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects (font (size 1.27 1.27)) (justify left)))
+			(property "Value" "Battery"
+				(at 2.54 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects (font (size 1.27 1.27)) (justify left)))
+			(property "Footprint" ""
+				(at 0 1.524 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "Datasheet" ""
+				(at 0 1.524 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "Description" "Multiple-cell battery"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "Sim.Device" "V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "Sim.Type" "DC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "Sim.Pins" "1=+ 2=-"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "ki_keywords" "batt voltage-source cell"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(symbol "Battery_0_1"
+				(rectangle (start -2.286 1.778) (end 2.286 1.524) (stroke (width 0) (type default)) (fill (type outline)))
+				(rectangle (start -2.286 -1.27) (end 2.286 -1.524) (stroke (width 0) (type default)) (fill (type outline)))
+				(rectangle (start -1.524 1.016) (end 1.524 0.508) (stroke (width 0) (type default)) (fill (type outline)))
+				(rectangle (start -1.524 -2.032) (end 1.524 -2.54) (stroke (width 0) (type default)) (fill (type outline)))
+				(polyline (pts (xy 0 1.778) (xy 0 2.54)) (stroke (width 0) (type default)) (fill (type none)))
+				(polyline (pts (xy 0 0) (xy 0 0.254)) (stroke (width 0) (type default)) (fill (type none)))
+				(polyline (pts (xy 0 -0.508) (xy 0 -0.254)) (stroke (width 0) (type default)) (fill (type none)))
+				(polyline (pts (xy 0 -1.016) (xy 0 -0.762)) (stroke (width 0) (type default)) (fill (type none)))
+				(polyline (pts (xy 0.762 3.048) (xy 1.778 3.048)) (stroke (width 0.254) (type default)) (fill (type none)))
+				(polyline (pts (xy 1.27 3.556) (xy 1.27 2.54)) (stroke (width 0.254) (type default)) (fill (type none))))
+			(symbol "Battery_1_1"
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "+" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27)))))
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "-" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers (hide yes))
+			(pin_names (offset 0) (hide yes))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects (font (size 1.27 1.27))))
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(symbol "GND_0_1"
+				(polyline
+					(pts (xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27))
+					(stroke (width 0) (type default))
+					(fill (type none))))
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "Device:Fuse"
+			(pin_numbers (hide yes))
+			(pin_names (offset 0))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "F"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects (font (size 1.27 1.27))))
+			(property "Value" "Fuse"
+				(at -1.905 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects (font (size 1.27 1.27))))
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "Description" "Fuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "ki_keywords" "fuse"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "ki_fp_filters" "*Fuse*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(symbol "Fuse_0_1"
+				(rectangle (start -0.762 -2.54) (end 0.762 2.54) (stroke (width 0.254) (type default)) (fill (type none)))
+				(polyline (pts (xy 0 2.54) (xy 0 -2.54)) (stroke (width 0) (type default)) (fill (type none))))
+			(symbol "Fuse_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27)))))
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "Switch:SW_SPST"
+			(pin_names (offset 0) (hide yes))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects (font (size 1.27 1.27))))
+			(property "Value" "SW_SPST"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects (font (size 1.27 1.27))))
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "Description" "Single Pole Single Throw (SPST) switch"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "ki_keywords" "switch lever"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(symbol "SW_SPST_0_0"
+				(circle (center -2.032 0) (radius 0.508) (stroke (width 0) (type default)) (fill (type none)))
+				(polyline (pts (xy -1.524 0.254) (xy 1.524 1.778)) (stroke (width 0) (type default)) (fill (type none)))
+				(circle (center 2.032 0) (radius 0.508) (stroke (width 0) (type default)) (fill (type none))))
+			(symbol "SW_SPST_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27)))))
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "B" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "Connector_Generic:Conn_01x02"
+			(pin_names (offset 1.016) (hide yes))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects (font (size 1.27 1.27))))
+			(property "Value" "Conn_01x02"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects (font (size 1.27 1.27))))
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(symbol "Conn_01x02_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -3.81)
+					(stroke (width 0.254) (type default))
+					(fill (type background)))
+				(rectangle (start -1.27 0.127) (end 0 -0.127) (stroke (width 0.1524) (type default)) (fill (type none)))
+				(rectangle (start -1.27 -2.413) (end 0 -2.667) (stroke (width 0.1524) (type default)) (fill (type none)))
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27)))))
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_2" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "Orbike:DCDC_48V_12V_150W"
+			(pin_names (offset 1.016))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "PS" (at 0 0 0) (effects (font (size 1.27 1.27))))
+			(property "Value" "DCDC_48V_12V_150W" (at 0 0 0) (effects (font (size 1.27 1.27))))
+			(property "Footprint" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+			(property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+			(property "Description" "Isolated 48 V to 12 V converter, 150 W"
+				(at 0 0 0)
+				(effects (font (size 1.27 1.27)) (hide yes)))
+			(symbol "DCDC_48V_12V_150W_0_1"
+				(rectangle
+					(start -12.7 2.54)
+					(end 12.7 -5.08)
+					(stroke (width 0.254) (type default))
+					(fill (type background))))
+			(symbol "DCDC_48V_12V_150W_1_1"
+				(pin passive line
+					(at -17.78 0 0)
+					(length 5.08)
+					(name "IN+" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27)))))
+				(pin passive line
+					(at -17.78 -2.54 0)
+					(length 5.08)
+					(name "IN-" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27)))))
+				(pin passive line
+					(at 17.78 0 180)
+					(length 5.08)
+					(name "OUT+" (effects (font (size 1.27 1.27))))
+					(number "3" (effects (font (size 1.27 1.27)))))
+				(pin passive line
+					(at 17.78 -2.54 180)
+					(length 5.08)
+					(name "OUT-" (effects (font (size 1.27 1.27))))
+					(number "4" (effects (font (size 1.27 1.27)))))))
+		(symbol "Device:D_Schottky"
+			(pin_numbers (hide yes))
+			(pin_names (offset 1.016) (hide yes))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects (font (size 1.27 1.27))))
+			(property "Value" "D_Schottky"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects (font (size 1.27 1.27))))
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "Description" "Schottky diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "ki_keywords" "diode Schottky"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(symbol "D_Schottky_0_1"
+				(polyline
+					(pts
+						(xy -1.905 0.635)
+						(xy -1.905 1.27)
+						(xy -1.27 1.27)
+						(xy -1.27 -1.27)
+						(xy -0.635 -1.27)
+						(xy -0.635 -0.635))
+					(stroke (width 0.254) (type default))
+					(fill (type none)))
+				(polyline
+					(pts (xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27))
+					(stroke (width 0.254) (type default))
+					(fill (type none)))
+				(polyline (pts (xy 1.27 0) (xy -1.27 0)) (stroke (width 0) (type default)) (fill (type none))))
+			(symbol "D_Schottky_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27)))))
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers (hide yes))
+			(pin_names (offset 0) (hide yes))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects (font (size 1.27 1.27))))
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27))))))
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts (xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27))
+					(stroke (width 0) (type default))
+					(fill (type none))))
+			(embedded_fonts no))
+		(symbol "Diode:SMAJ15A"
+			(pin_numbers (hide yes))
+			(pin_names (offset 1.016) (hide yes))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects (font (size 1.27 1.27))))
+			(property "Value" "SMAJ15A"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects (font (size 1.27 1.27))))
+			(property "Footprint" "Diode_SMD:D_SMA"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
+				(at -1.27 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "Description" "400W unidirectional Transient Voltage Suppressor, 15.0Vr, SMA(DO-214AC)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "ki_keywords" "unidirectional diode TVS voltage suppressor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "ki_fp_filters" "D*SMA*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(symbol "SMAJ15A_0_1"
+				(polyline
+					(pts (xy -0.762 1.27) (xy -1.27 1.27) (xy -1.27 -1.27))
+					(stroke (width 0.254) (type default))
+					(fill (type none)))
+				(polyline
+					(pts (xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27))
+					(stroke (width 0.254) (type default))
+					(fill (type none))))
+			(symbol "SMAJ15A_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A1" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27)))))
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A2" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "Device:C_Polarized"
+			(pin_numbers (hide yes))
+			(pin_names (offset 0.254))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects (font (size 1.27 1.27)) (justify left)))
+			(property "Value" "C_Polarized"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects (font (size 1.27 1.27)) (justify left)))
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "Description" "Polarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(property "ki_fp_filters" "CP_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects (font (size 1.27 1.27))))
+			(symbol "C_Polarized_0_1"
+				(rectangle (start -2.286 0.508) (end 2.286 1.016) (stroke (width 0) (type default)) (fill (type none)))
+				(polyline (pts (xy -1.778 2.286) (xy -0.762 2.286)) (stroke (width 0) (type default)) (fill (type none)))
+				(polyline (pts (xy -1.27 2.794) (xy -1.27 1.778)) (stroke (width 0) (type default)) (fill (type none)))
+				(rectangle (start 2.286 -0.508) (end -2.286 -1.016) (stroke (width 0) (type default)) (fill (type outline))))
+			(symbol "C_Polarized_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27)))))
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))))
+			(embedded_fonts no)))
+	(text "Orbike power distribution, 12 V. Fit one source only: BT501 for the prototype, PS501 later."
+		(exclude_from_sim no)
+		(at 20.00 14.00 0)
+		(effects (font (size 3 3) (bold yes)) (justify left top))
+		(uuid "d15d839d-4595-5f9e-855c-195ab6c56f41"))
+	(rectangle
+		(start 20 26)
+		(end 180 100)
+		(stroke (width 0.2) (type dash) (color 90 110 130 1))
+		(fill (type none))
+		(uuid "d08c703f-7855-52bb-8759-530437e559b5"))
+	(text "Source A, prototype: own battery, independent of the drive"
+		(exclude_from_sim no)
+		(at 22.00 28.00 0)
+		(effects (font (size 2.2 2.2) (bold yes)) (justify left top))
+		(uuid "a907dcc7-1610-582c-956b-18ce20ce40e3"))
+	(wire
+		(pts (xy 44.45 54.61) (xy 44.45 52.07))
+		(stroke (width 0) (type default))
+		(uuid "935a051a-a329-5267-8b1f-2c05e5c0a9f9"))
+	(label "BAT+"
+		(at 44.45 52.07 90)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "ed184269-5324-5a89-924c-5eb83f690a48"))
+	(wire
+		(pts (xy 44.45 64.77) (xy 44.45 67.31))
+		(stroke (width 0) (type default))
+		(uuid "8e65b7b9-6c49-54c7-8a8d-388d2d597044"))
+	(symbol
+		(lib_id "power:GND")
+		(at 44.45 67.31 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "a4ae6216-1511-583e-84ad-1f5e8b466510")
+		(property "Reference" "#PWR2001" (at 44.45 67.31 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 44.45 67.31 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "" (at 44.45 67.31 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 44.45 67.31 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 44.45 67.31 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances
+			(project "orbike-electronics"
+				(path "/960e9cae-4843-5ca2-af61-ea98e1332b51/4bcd83c5-62f5-539c-b062-199b54cdead6"
+					(reference "#PWR2001")
+					(unit 1)))))
+	(symbol
+		(lib_id "Device:Battery")
+		(at 44.45 59.69 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f9fc72ba-1a6b-5335-a688-6dbadf864de0")
+		(property "Reference" "BT501" (at 48.45 57.69 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "LiFePO4 12.8 V, 12 Ah, with BMS"
+			(at 48.45 63.69 0)
+			(effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "" (at 44.45 59.69 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 44.45 59.69 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "" (at 44.45 59.69 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(instances
+			(project "orbike-electronics"
+				(path "/960e9cae-4843-5ca2-af61-ea98e1332b51/4bcd83c5-62f5-539c-b062-199b54cdead6"
+					(reference "BT501")
+					(unit 1)))))
+	(wire
+		(pts (xy 96.52 49.53) (xy 93.98 49.53))
+		(stroke (width 0) (type default))
+		(uuid "d98d00d0-7677-5710-b434-4a85619cf770"))
+	(label "BAT+"
+		(at 93.98 49.53 180)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "5f0f7e7f-d983-5706-aa64-10fe1faf9d35"))
+	(wire
+		(pts (xy 104.14 49.53) (xy 106.68 49.53))
+		(stroke (width 0) (type default))
+		(uuid "56d810d3-ed8f-5c4e-91d7-d332c92be096"))
+	(label "BAT_F"
+		(at 106.68 49.53 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "14b67512-68fa-5291-a94c-68cf70803f0d"))
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 100.33 49.53 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c9081cba-efad-5132-ba9e-f8479f7956b5")
+		(property "Reference" "F501" (at 100.33 46.23 90) (effects (font (size 1.27 1.27))))
+		(property "Value" "15 A" (at 100.33 52.83 90) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 100.33 49.53 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 100.33 49.53 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 100.33 49.53 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances
+			(project "orbike-electronics"
+				(path "/960e9cae-4843-5ca2-af61-ea98e1332b51/4bcd83c5-62f5-539c-b062-199b54cdead6"
+					(reference "F501")
+					(unit 1)))))
+	(wire
+		(pts (xy 138.43 49.53) (xy 135.89 49.53))
+		(stroke (width 0) (type default))
+		(uuid "d09e58b8-ffd3-5367-86f3-ca6cf08f7184"))
+	(label "BAT_F"
+		(at 135.89 49.53 180)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "59a87225-432e-55f6-8ec5-aeb9a67886d3"))
+	(wire
+		(pts (xy 148.59 49.53) (xy 151.13 49.53))
+		(stroke (width 0) (type default))
+		(uuid "f09c85c5-3a05-5429-a820-97266e69824d"))
+	(label "12V_BUS"
+		(at 151.13 49.53 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "a210ffd1-4bce-5946-a3fe-f3eaa073e526"))
+	(symbol
+		(lib_id "Switch:SW_SPST")
+		(at 143.51 49.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "79fad1e4-cdc3-5578-915d-a33c64dec353")
+		(property "Reference" "SW501" (at 143.51 45.53 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "main switch" (at 143.51 53.53 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 143.51 49.53 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 143.51 49.53 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 143.51 49.53 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances
+			(project "orbike-electronics"
+				(path "/960e9cae-4843-5ca2-af61-ea98e1332b51/4bcd83c5-62f5-539c-b062-199b54cdead6"
+					(reference "SW501")
+					(unit 1)))))
+	(rectangle
+		(start 190 26)
+		(end 400 100)
+		(stroke (width 0.2) (type dash) (color 90 110 130 1))
+		(fill (type none))
+		(uuid "fa6cdfd4-8ac9-517b-b358-cde12e78f4e5"))
+	(text "Source B, later: from the drive battery (not fitted)"
+		(exclude_from_sim no)
+		(at 192.00 28.00 0)
+		(effects (font (size 2.2 2.2) (bold yes)) (justify left top))
+		(uuid "641b1d1e-5a5b-5ab8-b7bf-b8f97d2485da"))
+	(wire
+		(pts (xy 204.47 54.61) (xy 201.93 54.61))
+		(stroke (width 0) (type default))
+		(uuid "f6c6a2df-a7bb-5cbc-9276-4417ea8f8bfd"))
+	(label "VDRV"
+		(at 201.93 54.61 180)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "8c381b5f-60cc-514d-88d9-0492273e5109"))
+	(wire
+		(pts (xy 204.47 57.15) (xy 201.93 57.15))
+		(stroke (width 0) (type default))
+		(uuid "5e1e3578-479b-5452-8a64-693d4087819d"))
+	(label "GND_DRV"
+		(at 201.93 57.15 180)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "c58843c2-f9e8-56fd-8d0b-6fce3cbebe9d"))
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 209.55 54.61 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b0e17544-f311-5478-ae11-92e5d52e3610")
+		(property "Reference" "J501" (at 212.55 53.31 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "drive battery 48 V" (at 212.55 55.91 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "" (at 209.55 54.61 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 209.55 54.61 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "" (at 209.55 54.61 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(instances
+			(project "orbike-electronics"
+				(path "/960e9cae-4843-5ca2-af61-ea98e1332b51/4bcd83c5-62f5-539c-b062-199b54cdead6"
+					(reference "J501")
+					(unit 1)))))
+	(wire
+		(pts (xy 246.38 52.07) (xy 243.84 52.07))
+		(stroke (width 0) (type default))
+		(uuid "97253923-a161-59c4-8ef6-a804ba12012a"))
+	(label "VDRV"
+		(at 243.84 52.07 180)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "5cfa00af-c7fa-509f-98bc-fb2e14d87e3a"))
+	(wire
+		(pts (xy 254.00 52.07) (xy 256.54 52.07))
+		(stroke (width 0) (type default))
+		(uuid "0df07393-cbe7-5193-bcc6-842db7076653"))
+	(label "VDRV_F"
+		(at 256.54 52.07 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "efa1e96e-a33c-50b1-8f54-6a2540080475"))
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 250.19 52.07 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "26ca7503-d52f-5b20-a57c-99b18bca12a1")
+		(property "Reference" "F502" (at 250.19 48.77 90) (effects (font (size 1.27 1.27))))
+		(property "Value" "5 A, 60 V DC" (at 250.19 55.37 90) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 250.19 52.07 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 250.19 52.07 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 250.19 52.07 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances
+			(project "orbike-electronics"
+				(path "/960e9cae-4843-5ca2-af61-ea98e1332b51/4bcd83c5-62f5-539c-b062-199b54cdead6"
+					(reference "F502")
+					(unit 1)))))
+	(wire
+		(pts (xy 294.64 54.61) (xy 292.10 54.61))
+		(stroke (width 0) (type default))
+		(uuid "3f0ebbac-c514-5bf1-a990-327a5e35cda0"))
+	(label "VDRV_F"
+		(at 292.10 54.61 180)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "ca859e6c-87a8-54d0-b1e7-17761766369f"))
+	(wire
+		(pts (xy 294.64 57.15) (xy 292.10 57.15))
+		(stroke (width 0) (type default))
+		(uuid "46336667-a29d-50cb-81bd-aea1e919d421"))
+	(label "GND_DRV"
+		(at 292.10 57.15 180)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "1deba7d3-3b8c-517e-8817-ee442b692dfc"))
+	(wire
+		(pts (xy 330.20 54.61) (xy 332.74 54.61))
+		(stroke (width 0) (type default))
+		(uuid "45a72397-1879-5b42-9a66-e459b92e7e42"))
+	(label "PS_OUT"
+		(at 332.74 54.61 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "ff8b722c-ac02-549a-ac0b-6407c5921476"))
+	(wire
+		(pts (xy 330.20 57.15) (xy 332.74 57.15))
+		(stroke (width 0) (type default))
+		(uuid "1585722e-335c-57d6-874d-48a8ffbff4b5"))
+	(label "GND"
+		(at 332.74 57.15 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "27bb94b5-0987-5e53-99c3-cdf86b133cb4"))
+	(symbol
+		(lib_id "Orbike:DCDC_48V_12V_150W")
+		(at 312.42 54.61 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "46a16984-bf4c-5b73-afaa-75c7407a9fe3")
+		(property "Reference" "PS501" (at 312.42 50.61 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "42-60 V to 12 V, 150 W, isolated" (at 312.42 61.15 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 312.42 54.61 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 312.42 54.61 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 312.42 54.61 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances
+			(project "orbike-electronics"
+				(path "/960e9cae-4843-5ca2-af61-ea98e1332b51/4bcd83c5-62f5-539c-b062-199b54cdead6"
+					(reference "PS501")
+					(unit 1)))))
+	(wire
+		(pts (xy 375.92 54.61) (xy 378.46 54.61))
+		(stroke (width 0) (type default))
+		(uuid "8171bcd2-72a7-5247-8afe-c4fb5971f28e"))
+	(label "12V_BUS"
+		(at 378.46 54.61 0)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "2ef727b7-02f3-5d6b-85ef-bd2647eeaf0d"))
+	(wire
+		(pts (xy 368.30 54.61) (xy 365.76 54.61))
+		(stroke (width 0) (type default))
+		(uuid "16837b84-4482-5136-8282-8f1d5fe9b5d6"))
+	(label "PS_OUT"
+		(at 365.76 54.61 180)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "80ac4b00-799a-5113-9a0f-81626226e3b1"))
+	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 372.11 54.61 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "f0d4a680-38c7-57aa-8a07-2518a82c1c00")
+		(property "Reference" "D502" (at 372.11 51.61 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "SBR 20 A" (at 372.11 57.61 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 372.11 54.61 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 372.11 54.61 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 372.11 54.61 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances
+			(project "orbike-electronics"
+				(path "/960e9cae-4843-5ca2-af61-ea98e1332b51/4bcd83c5-62f5-539c-b062-199b54cdead6"
+					(reference "D502")
+					(unit 1)))))
+	(text "A full 48 V pack (13 cells) reaches about 54.6 V, so every part here is rated for at least 60 V.\nThe drive controller and its connector are not chosen yet."
+		(exclude_from_sim no)
+		(at 194.00 90.00 0)
+		(effects (font (size 1.8 1.8)) (justify left top))
+		(uuid "d745adea-f106-54fb-9dac-783478f44ca7"))
+	(rectangle
+		(start 20 110)
+		(end 400 190)
+		(stroke (width 0.2) (type dash) (color 90 110 130 1))
+		(fill (type none))
+		(uuid "80e8c48f-fd5b-589c-99da-f5cd59d15969"))
+	(text "Distribution: one fuse and one connector per board"
+		(exclude_from_sim no)
+		(at 22.00 112.00 0)
+		(effects (font (size 2.2 2.2) (bold yes)) (justify left top))
+		(uuid "e5224b87-fef4-53ab-b063-304d4c2a5337"))
+	(wire
+		(pts (xy 44.45 134.62) (xy 41.91 134.62))
+		(stroke (width 0) (type default))
+		(uuid "696af4e6-b62b-5c04-aec4-c763efc20a0e"))
+	(label "12V_BUS"
+		(at 41.91 134.62 180)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "969be713-0f9d-59c4-9f3c-283f4b6ade55"))
+	(wire
+		(pts (xy 52.07 134.62) (xy 54.61 134.62))
+		(stroke (width 0) (type default))
+		(uuid "defc7c10-1ba8-5824-8e70-aee6fbe07d1b"))
+	(hierarchical_label "12V_FRONT"
+		(shape bidirectional)
+		(at 54.61 134.62 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "8be8de3e-0d02-5850-885f-15d09aa6c785"))
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 48.26 134.62 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "73bbf516-7ca4-51d4-bed3-5ef32a01dc54")
+		(property "Reference" "F503" (at 48.26 131.32 90) (effects (font (size 1.27 1.27))))
+		(property "Value" "7.5 A" (at 48.26 137.92 90) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 48.26 134.62 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 48.26 134.62 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 48.26 134.62 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances
+			(project "orbike-electronics"
+				(path "/960e9cae-4843-5ca2-af61-ea98e1332b51/4bcd83c5-62f5-539c-b062-199b54cdead6"
+					(reference "F503")
+					(unit 1)))))
+	(wire
+		(pts (xy 53.34 160.02) (xy 50.80 160.02))
+		(stroke (width 0) (type default))
+		(uuid "b13c1a17-8e06-5146-9f8f-0eb56caf1afd"))
+	(hierarchical_label "12V_FRONT"
+		(shape bidirectional)
+		(at 50.80 160.02 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "0a88c5a1-a7b6-55c2-a60b-6f44e08f7250"))
+	(wire
+		(pts (xy 53.34 162.56) (xy 50.80 162.56))
+		(stroke (width 0) (type default))
+		(uuid "b6d9a8e0-b84b-5007-8719-dfca9c608123"))
+	(symbol
+		(lib_id "power:GND")
+		(at 50.80 162.56 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "51661999-fbd4-5af3-836e-f2fd9f8a1438")
+		(property "Reference" "#PWR2002" (at 50.80 162.56 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 50.80 162.56 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "" (at 50.80 162.56 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 50.80 162.56 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 50.80 162.56 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances
+			(project "orbike-electronics"
+				(path "/960e9cae-4843-5ca2-af61-ea98e1332b51/4bcd83c5-62f5-539c-b062-199b54cdead6"
+					(reference "#PWR2002")
+					(unit 1)))))
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 58.42 160.02 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "79870733-d3bb-5ceb-9f35-375166a34444")
+		(property "Reference" "J502" (at 61.42 158.72 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "front sphere" (at 61.42 161.32 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "" (at 58.42 160.02 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 58.42 160.02 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "" (at 58.42 160.02 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(instances
+			(project "orbike-electronics"
+				(path "/960e9cae-4843-5ca2-af61-ea98e1332b51/4bcd83c5-62f5-539c-b062-199b54cdead6"
+					(reference "J502")
+					(unit 1)))))
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 90.17 152.40 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "199da7e6-54b5-5245-9b47-b430b3498245")
+		(property "Reference" "#FLG2003" (at 90.17 152.40 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "PWR_FLAG" (at 90.17 148.40 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 90.17 152.40 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 90.17 152.40 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 90.17 152.40 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances
+			(project "orbike-electronics"
+				(path "/960e9cae-4843-5ca2-af61-ea98e1332b51/4bcd83c5-62f5-539c-b062-199b54cdead6"
+					(reference "#FLG2003")
+					(unit 1)))))
+	(wire
+		(pts (xy 90.17 152.40) (xy 90.17 154.94))
+		(stroke (width 0) (type default))
+		(uuid "61e7f425-2f63-5dac-9639-71a4b7910ca5"))
+	(hierarchical_label "12V_FRONT"
+		(shape bidirectional)
+		(at 90.17 154.94 270)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "9df7eff9-b2bf-57bb-b495-0307c4286c82"))
+	(wire
+		(pts (xy 135.89 134.62) (xy 133.35 134.62))
+		(stroke (width 0) (type default))
+		(uuid "5e115a3b-ef1e-5553-a1ae-849d531374fc"))
+	(label "12V_BUS"
+		(at 133.35 134.62 180)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "567cb77a-7e35-51df-9c80-ce01146909ef"))
+	(wire
+		(pts (xy 143.51 134.62) (xy 146.05 134.62))
+		(stroke (width 0) (type default))
+		(uuid "edb94550-afad-5eb1-82cc-42b80c19b1a6"))
+	(hierarchical_label "12V_REAR"
+		(shape bidirectional)
+		(at 146.05 134.62 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "e386b3db-c21b-5f4c-9b4b-66b92381822e"))
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 139.70 134.62 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "82f89a70-0186-5457-8451-6a542ec18098")
+		(property "Reference" "F504" (at 139.70 131.32 90) (effects (font (size 1.27 1.27))))
+		(property "Value" "7.5 A" (at 139.70 137.92 90) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 139.70 134.62 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 139.70 134.62 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 139.70 134.62 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances
+			(project "orbike-electronics"
+				(path "/960e9cae-4843-5ca2-af61-ea98e1332b51/4bcd83c5-62f5-539c-b062-199b54cdead6"
+					(reference "F504")
+					(unit 1)))))
+	(wire
+		(pts (xy 144.78 160.02) (xy 142.24 160.02))
+		(stroke (width 0) (type default))
+		(uuid "2d3a1de7-e63b-5e4e-b5ba-5a3caea42128"))
+	(hierarchical_label "12V_REAR"
+		(shape bidirectional)
+		(at 142.24 160.02 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "fb874e2c-29f1-5ffe-8112-9ccee3cfba27"))
+	(wire
+		(pts (xy 144.78 162.56) (xy 142.24 162.56))
+		(stroke (width 0) (type default))
+		(uuid "b672cb43-9466-551b-9a1a-052f3ab5afb1"))
+	(symbol
+		(lib_id "power:GND")
+		(at 142.24 162.56 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "e67828a0-f751-5e79-86e4-fd5cc456b6be")
+		(property "Reference" "#PWR2004" (at 142.24 162.56 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 142.24 162.56 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "" (at 142.24 162.56 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 142.24 162.56 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 142.24 162.56 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances
+			(project "orbike-electronics"
+				(path "/960e9cae-4843-5ca2-af61-ea98e1332b51/4bcd83c5-62f5-539c-b062-199b54cdead6"
+					(reference "#PWR2004")
+					(unit 1)))))
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 149.86 160.02 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a76d4ec6-94ba-5896-8f3e-6f7502185e27")
+		(property "Reference" "J503" (at 152.86 158.72 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "rear sphere" (at 152.86 161.32 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "" (at 149.86 160.02 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 149.86 160.02 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "" (at 149.86 160.02 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(instances
+			(project "orbike-electronics"
+				(path "/960e9cae-4843-5ca2-af61-ea98e1332b51/4bcd83c5-62f5-539c-b062-199b54cdead6"
+					(reference "J503")
+					(unit 1)))))
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 181.61 152.40 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "69a2957e-4868-52df-b562-bb434ceb2981")
+		(property "Reference" "#FLG2005" (at 181.61 152.40 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "PWR_FLAG" (at 181.61 148.40 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 181.61 152.40 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 181.61 152.40 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 181.61 152.40 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances
+			(project "orbike-electronics"
+				(path "/960e9cae-4843-5ca2-af61-ea98e1332b51/4bcd83c5-62f5-539c-b062-199b54cdead6"
+					(reference "#FLG2005")
+					(unit 1)))))
+	(wire
+		(pts (xy 181.61 152.40) (xy 181.61 154.94))
+		(stroke (width 0) (type default))
+		(uuid "aa9ff29e-6481-527e-becd-98b706355725"))
+	(hierarchical_label "12V_REAR"
+		(shape bidirectional)
+		(at 181.61 154.94 270)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "325cfc9c-4a2c-5b68-a99e-302de8066248"))
+	(wire
+		(pts (xy 228.60 134.62) (xy 226.06 134.62))
+		(stroke (width 0) (type default))
+		(uuid "9dd74395-ce53-57e4-ae5c-303e5e00da63"))
+	(label "12V_BUS"
+		(at 226.06 134.62 180)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "26d35f85-00d8-5ff5-be43-63a85b95a63f"))
+	(wire
+		(pts (xy 236.22 134.62) (xy 238.76 134.62))
+		(stroke (width 0) (type default))
+		(uuid "942882e0-b4d4-5c74-8a65-5591afb7d656"))
+	(hierarchical_label "12V_MAIN"
+		(shape bidirectional)
+		(at 238.76 134.62 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "aa55e4fa-4982-59c5-8eb4-6d4ab4b9d105"))
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 232.41 134.62 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "37bf35a0-0335-58d0-90cc-bd923d2a6dc6")
+		(property "Reference" "F505" (at 232.41 131.32 90) (effects (font (size 1.27 1.27))))
+		(property "Value" "2 A" (at 232.41 137.92 90) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 232.41 134.62 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 232.41 134.62 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 232.41 134.62 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances
+			(project "orbike-electronics"
+				(path "/960e9cae-4843-5ca2-af61-ea98e1332b51/4bcd83c5-62f5-539c-b062-199b54cdead6"
+					(reference "F505")
+					(unit 1)))))
+	(wire
+		(pts (xy 237.49 160.02) (xy 234.95 160.02))
+		(stroke (width 0) (type default))
+		(uuid "ac1c8002-e56f-50cb-8c4d-6ea56d1ccfa4"))
+	(hierarchical_label "12V_MAIN"
+		(shape bidirectional)
+		(at 234.95 160.02 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "5a88682b-c688-58e5-ab5a-d15c00fc13e2"))
+	(wire
+		(pts (xy 237.49 162.56) (xy 234.95 162.56))
+		(stroke (width 0) (type default))
+		(uuid "d803f7ee-1fba-5619-b927-65d861f9bfcb"))
+	(symbol
+		(lib_id "power:GND")
+		(at 234.95 162.56 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "54acfd1e-c96f-5a2f-827e-cc7d621b8d59")
+		(property "Reference" "#PWR2006" (at 234.95 162.56 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 234.95 162.56 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "" (at 234.95 162.56 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 234.95 162.56 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 234.95 162.56 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances
+			(project "orbike-electronics"
+				(path "/960e9cae-4843-5ca2-af61-ea98e1332b51/4bcd83c5-62f5-539c-b062-199b54cdead6"
+					(reference "#PWR2006")
+					(unit 1)))))
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 242.57 160.02 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "eb98571b-3a5f-5404-9076-a9d385c6af49")
+		(property "Reference" "J504" (at 245.57 158.72 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "main unit" (at 245.57 161.32 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "" (at 242.57 160.02 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 242.57 160.02 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "" (at 242.57 160.02 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(instances
+			(project "orbike-electronics"
+				(path "/960e9cae-4843-5ca2-af61-ea98e1332b51/4bcd83c5-62f5-539c-b062-199b54cdead6"
+					(reference "J504")
+					(unit 1)))))
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 274.32 152.40 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "58f96320-92e9-5e63-9719-db7d34e1292a")
+		(property "Reference" "#FLG2007" (at 274.32 152.40 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "PWR_FLAG" (at 274.32 148.40 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 274.32 152.40 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 274.32 152.40 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 274.32 152.40 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances
+			(project "orbike-electronics"
+				(path "/960e9cae-4843-5ca2-af61-ea98e1332b51/4bcd83c5-62f5-539c-b062-199b54cdead6"
+					(reference "#FLG2007")
+					(unit 1)))))
+	(wire
+		(pts (xy 274.32 152.40) (xy 274.32 154.94))
+		(stroke (width 0) (type default))
+		(uuid "8161664b-2d2a-5f51-80aa-523d758177be"))
+	(hierarchical_label "12V_MAIN"
+		(shape bidirectional)
+		(at 274.32 154.94 270)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "a9698af0-0e8f-51b5-a6e5-f5982589e610"))
+	(wire
+		(pts (xy 320.04 134.62) (xy 317.50 134.62))
+		(stroke (width 0) (type default))
+		(uuid "15fd7fa2-d19d-54c7-b7a7-45b6ca38deab"))
+	(label "12V_BUS"
+		(at 317.50 134.62 180)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "92f71941-24ca-59cc-840c-908693abf517"))
+	(wire
+		(pts (xy 327.66 134.62) (xy 330.20 134.62))
+		(stroke (width 0) (type default))
+		(uuid "335b667a-0ab7-53d2-a87a-a27a7ea5d1da"))
+	(hierarchical_label "12V_GUARD"
+		(shape bidirectional)
+		(at 330.20 134.62 0)
+		(effects (font (size 1.27 1.27)) (justify left))
+		(uuid "f2e727ab-339f-53da-9b89-0d3d1a31a9ff"))
+	(symbol
+		(lib_id "Device:Fuse")
+		(at 323.85 134.62 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e8408003-7afc-5466-a3c6-8433865ab3f1")
+		(property "Reference" "F506" (at 323.85 131.32 90) (effects (font (size 1.27 1.27))))
+		(property "Value" "2 A" (at 323.85 137.92 90) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 323.85 134.62 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 323.85 134.62 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 323.85 134.62 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances
+			(project "orbike-electronics"
+				(path "/960e9cae-4843-5ca2-af61-ea98e1332b51/4bcd83c5-62f5-539c-b062-199b54cdead6"
+					(reference "F506")
+					(unit 1)))))
+	(wire
+		(pts (xy 328.93 160.02) (xy 326.39 160.02))
+		(stroke (width 0) (type default))
+		(uuid "a14a00fd-8a16-5b8b-9914-83c1bdd2a16a"))
+	(hierarchical_label "12V_GUARD"
+		(shape bidirectional)
+		(at 326.39 160.02 180)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "6691dcd9-dd05-58c0-8d8b-f86d4ca89f58"))
+	(wire
+		(pts (xy 328.93 162.56) (xy 326.39 162.56))
+		(stroke (width 0) (type default))
+		(uuid "21e14a77-9783-58cf-bccd-8d94e4bdf91a"))
+	(symbol
+		(lib_id "power:GND")
+		(at 326.39 162.56 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "d09898dd-17de-5c15-ae3e-de0e73b56a7b")
+		(property "Reference" "#PWR2008" (at 326.39 162.56 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 326.39 162.56 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "" (at 326.39 162.56 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 326.39 162.56 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 326.39 162.56 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances
+			(project "orbike-electronics"
+				(path "/960e9cae-4843-5ca2-af61-ea98e1332b51/4bcd83c5-62f5-539c-b062-199b54cdead6"
+					(reference "#PWR2008")
+					(unit 1)))))
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 334.01 160.02 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2370171d-1519-58c4-a861-f18db24b3505")
+		(property "Reference" "J505" (at 337.01 158.72 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "guard" (at 337.01 161.32 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "" (at 334.01 160.02 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 334.01 160.02 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "" (at 334.01 160.02 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(instances
+			(project "orbike-electronics"
+				(path "/960e9cae-4843-5ca2-af61-ea98e1332b51/4bcd83c5-62f5-539c-b062-199b54cdead6"
+					(reference "J505")
+					(unit 1)))))
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 365.76 152.40 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "fbe9c761-a9e0-5904-b2d0-f7dcfceaf30a")
+		(property "Reference" "#FLG2009" (at 365.76 152.40 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "PWR_FLAG" (at 365.76 148.40 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 365.76 152.40 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 365.76 152.40 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 365.76 152.40 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances
+			(project "orbike-electronics"
+				(path "/960e9cae-4843-5ca2-af61-ea98e1332b51/4bcd83c5-62f5-539c-b062-199b54cdead6"
+					(reference "#FLG2009")
+					(unit 1)))))
+	(wire
+		(pts (xy 365.76 152.40) (xy 365.76 154.94))
+		(stroke (width 0) (type default))
+		(uuid "49e449d2-494a-51e4-b92d-eed17016f8e5"))
+	(hierarchical_label "12V_GUARD"
+		(shape bidirectional)
+		(at 365.76 154.94 270)
+		(effects (font (size 1.27 1.27)) (justify right))
+		(uuid "7ccc2b56-2e16-5f3b-87e3-20c670ecc224"))
+	(wire
+		(pts (xy 55.88 208.28) (xy 53.34 208.28))
+		(stroke (width 0) (type default))
+		(uuid "a0bcfc0b-0be9-5be0-91e5-cb316fd6e4c6"))
+	(label "12V_BUS"
+		(at 53.34 208.28 180)
+		(effects (font (size 1.27 1.27)) (justify right bottom))
+		(uuid "781bb839-fd8d-5ae9-9bf5-64c5768f54ac"))
+	(wire
+		(pts (xy 63.50 208.28) (xy 66.04 208.28))
+		(stroke (width 0) (type default))
+		(uuid "49d3e104-a272-5559-960f-1fdf52ca6b69"))
+	(symbol
+		(lib_id "power:GND")
+		(at 66.04 208.28 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "eba0b5e5-3c5b-5b58-8724-b8aec1d18e16")
+		(property "Reference" "#PWR2010" (at 66.04 208.28 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 66.04 208.28 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "" (at 66.04 208.28 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 66.04 208.28 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 66.04 208.28 90) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances
+			(project "orbike-electronics"
+				(path "/960e9cae-4843-5ca2-af61-ea98e1332b51/4bcd83c5-62f5-539c-b062-199b54cdead6"
+					(reference "#PWR2010")
+					(unit 1)))))
+	(symbol
+		(lib_id "Diode:SMAJ15A")
+		(at 59.69 208.28 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "17ea5003-db84-5102-b04c-13e9df2d1c35")
+		(property "Reference" "D501" (at 59.69 204.98 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "SMAJ15A" (at 59.69 211.58 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 59.69 208.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 59.69 208.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 59.69 208.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances
+			(project "orbike-electronics"
+				(path "/960e9cae-4843-5ca2-af61-ea98e1332b51/4bcd83c5-62f5-539c-b062-199b54cdead6"
+					(reference "D501")
+					(unit 1)))))
+	(wire
+		(pts (xy 110.49 208.28) (xy 110.49 205.74))
+		(stroke (width 0) (type default))
+		(uuid "a01377ca-8d76-564a-8079-6dc821a3356d"))
+	(label "12V_BUS"
+		(at 110.49 205.74 90)
+		(effects (font (size 1.27 1.27)) (justify left bottom))
+		(uuid "0000a281-eb77-5400-b349-f18dc45fd89e"))
+	(wire
+		(pts (xy 110.49 215.90) (xy 110.49 218.44))
+		(stroke (width 0) (type default))
+		(uuid "50506fae-f8bc-5113-b59c-0b21064fe84e"))
+	(symbol
+		(lib_id "power:GND")
+		(at 110.49 218.44 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "ab4f185e-97aa-5cdc-b9d1-23f80fc8ff0d")
+		(property "Reference" "#PWR2011" (at 110.49 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 110.49 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "" (at 110.49 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 110.49 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 110.49 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances
+			(project "orbike-electronics"
+				(path "/960e9cae-4843-5ca2-af61-ea98e1332b51/4bcd83c5-62f5-539c-b062-199b54cdead6"
+					(reference "#PWR2011")
+					(unit 1)))))
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 110.49 212.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9212e2fa-9d28-5a07-8bf6-75c101812d34")
+		(property "Reference" "C501" (at 113.09 210.79 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "1000u 25V" (at 113.09 213.39 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "" (at 110.49 212.09 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "" (at 110.49 212.09 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "" (at 110.49 212.09 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(instances
+			(project "orbike-electronics"
+				(path "/960e9cae-4843-5ca2-af61-ea98e1332b51/4bcd83c5-62f5-539c-b062-199b54cdead6"
+					(reference "C501")
+					(unit 1)))))
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 139.70 205.74 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "491739f9-9d93-5c0e-b9dd-f59013e7cd2b")
+		(property "Reference" "#FLG2012" (at 139.70 205.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "PWR_FLAG" (at 139.70 201.74 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 139.70 205.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 139.70 205.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 139.70 205.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances
+			(project "orbike-electronics"
+				(path "/960e9cae-4843-5ca2-af61-ea98e1332b51/4bcd83c5-62f5-539c-b062-199b54cdead6"
+					(reference "#FLG2012")
+					(unit 1)))))
+	(wire
+		(pts (xy 139.70 205.74) (xy 139.70 208.28))
+		(stroke (width 0) (type default))
+		(uuid "9b9a0d66-4135-5a53-b17a-12d959c4147f"))
+	(symbol
+		(lib_id "power:GND")
+		(at 139.70 208.28 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "94906768-39b0-51ec-8cb4-f880459ac0d3")
+		(property "Reference" "#PWR2013" (at 139.70 208.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 139.70 208.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Footprint" "" (at 139.70 208.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 139.70 208.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 139.70 208.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances
+			(project "orbike-electronics"
+				(path "/960e9cae-4843-5ca2-af61-ea98e1332b51/4bcd83c5-62f5-539c-b062-199b54cdead6"
+					(reference "#PWR2013")
+					(unit 1)))))
+	(text "Position lights stay separate: ready-made bicycle lights with their own battery, so they work without Orbike electronics."
+		(exclude_from_sim no)
+		(at 160.00 206.00 0)
+		(effects (font (size 1.8 1.8)) (justify left top))
+		(uuid "0e024bb3-8a2c-5e40-bc7e-8932784ed5f5"))
+	(embedded_fonts no))

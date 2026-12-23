@@ -1,0 +1,30 @@
+ERC report (2026-12-23T09:16:11, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+
+***** Sheet /Power distribution/
+
+***** Sheet /Front sphere controller/
+
+***** Sheet /Main unit/
+[pin_to_pin]: Pins of type Tri-state and Output are connected
+    ; warning
+    @(314.96 mm, 121.92 mm): Symbol U304 Pin 5 [MISO, Tri-state, Line]
+    @(307.34 mm, 53.34 mm): Symbol U303 Pin 3 [MISO, Output, Line]
+
+***** Sheet /Guard/
+[same_local_global_label]: Local and global labels have same name
+    ; warning
+    @(111.76 mm, 214.63 mm): Symbol #PWR5024 Pin 1 [Power input, Line]
+    @(524.51 mm, 134.62 mm): Label 'GND'
+
+***** Sheet /Rear sphere controller/
+
+ ** ERC messages: 2  Errors 0  Warnings 2
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
