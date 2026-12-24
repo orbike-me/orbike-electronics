@@ -1,9 +1,4 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/orbike-horizontal-on-dark.svg">
-    <img src="assets/orbike-horizontal-on-light.svg" alt="Orbike" width="360">
-  </picture>
-</p>
+<p align="center"><img src="https://raw.githubusercontent.com/orbike-me/.github/main/profile/assets/banner.jpg" alt="Orbike: a rider on a vehicle with two LED spheres" width="100%"></p>
 
 <h3 align="center">Electronics and software for a tilting four-wheel e-bike</h3>
 
